@@ -3,29 +3,8 @@
     "name": "Sony WH-1000XM5",
     "region": "nz",
     "targetPrice": 450,
-    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSP04ykvsjsraTk396YCtlaAQzfg5alQlHIerPSD9jcK8CFJWxe8i42HfYF-8j8JMOxml0trhyPG295D_2J5-CscuIhlbyOPjxKrX0rTcHayywAkE6w55SHXw",
-    "storesOnSale": [
-      {
-        "name": "Magnum Sound & Vision",
-        "price": 398.0,
-        "link": "https://www.google.co.nz/search?ibp=oshop&q=Sony WH-1000XM5&prds=catalogid:14556986932651510680,productid:2907943994982299952,headlineOfferDocid:11852971165845083709,imageDocid:9071129715964706439,rds:PC_6726026621237684737|PROD_PC_6726026621237684737,gpcid:13806400259651122844,pvt:hg&hl=en&gl=nz&udm=28"
-      },
-      {
-        "name": "Auckland Airport",
-        "price": 366.86,
-        "link": "https://www.google.co.nz/search?ibp=oshop&q=Sony WH-1000XM5&prds=catalogid:16864155713509914155,productid:12472090048908879403,headlineOfferDocid:2221689635117646088,imageDocid:8161259130461978431,rds:PC_11726664398501807381|PROD_PC_11726664398501807381,gpcid:11726664398501807381,mid:576462892684740299,pvt:hg&hl=en&gl=nz&udm=28"
-      },
-      {
-        "name": "Heathcotes",
-        "price": 337.0,
-        "link": "https://www.google.co.nz/search?ibp=oshop&q=Sony WH-1000XM5&prds=catalogid:12925849453460004859,productid:15493260335228862595,headlineOfferDocid:12280521814280901008,imageDocid:8188439034275960509,rds:PC_15464749772481750519|PROD_PC_15464749772481750519,gpcid:15464749772481750519,mid:576462917387791116,pvt:hg&hl=en&gl=nz&udm=28"
-      },
-      {
-        "name": "GadgetiCloud",
-        "price": 449.75,
-        "link": "https://www.google.co.nz/search?ibp=oshop&q=Sony WH-1000XM5&prds=catalogid:3419217076316463587,productid:4960766867308423100,headlineOfferDocid:3453016910272438103,imageDocid:51772550520391052,rds:PC_15464749772481750519|PROD_PC_15464749772481750519,gpcid:10056688916424387717,pvt:hg&hl=en&gl=nz&udm=28"
-      }
-    ]
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR9K9BXL1_vTQh7isSgCXCBKXr_4R3nc0ewFuEJ34SZwyBOA0hehVi4wXjNzH-L78M7-VKZNhzAS1fVlKm3vo4Pfin4kv1Rd0hs8CiHp6Y",
+    "storesOnSale": []
   },
   {
     "name": "iPhone 15 128GB",
